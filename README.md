@@ -1,2 +1,2 @@
-# movie-web-
-movie website for all
+# movie-web
+Movie website made with Nodejs.
